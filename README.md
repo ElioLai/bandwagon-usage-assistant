@@ -1,0 +1,53 @@
+# Bandwagon Usage Assistant
+
+Bandwagon Usage Assistant is a small Android app for checking BandwagonHost / KiwiVM traffic usage through the KiwiVM API.
+
+It focuses on one simple job: open the app, tap refresh, and see current monthly traffic usage without logging into the web control panel.
+
+## Use Case
+
+This app is useful when you only want to check usage and basic service status quickly. KiwiVM APIs can support more advanced operations such as rebooting or reinstalling a VPS, but this app intentionally keeps the scope small and read-oriented.
+
+## Features
+
+- Save KiwiVM VEID and API Key locally in the app.
+- Query `getLiveServiceInfo`.
+- Show used, total, remaining traffic, usage percentage, reset date, and update time.
+- Show basic service status such as running state, IP, SSH port, OS, disk, RAM, and swap.
+- Home screen widget for quick traffic status.
+- Usage threshold notifications.
+- No reboot, shutdown, reinstall, or other destructive VPS operations.
+
+## Build
+
+Requirements:
+
+- JDK 17
+- Android SDK
+- Gradle wrapper included in this repository
+
+Build debug APK:
+
+```bash
+./gradlew :app:assembleDebug
+```
+
+The debug APK will be generated under:
+
+```text
+app/build/outputs/apk/debug/
+```
+
+## Main Source
+
+```text
+app/src/main/java/com/agentos/bandwagonusage/
+```
+
+## Privacy
+
+Do not commit a real VEID, API Key, server IP, SSH port, or account information. Credentials should stay only in the installed app's private storage.
+
+## License
+
+MIT License. See `LICENSE`.
