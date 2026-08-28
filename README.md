@@ -19,7 +19,7 @@ This app is useful when you only want to check usage and basic service status qu
 - Automatically follow the system light/dark mode by default, without an in-app theme switch.
 - No reboot, shutdown, reinstall, or other destructive VPS operations.
 
-## Latest Update
+## Latest Update — v0.1.1
 
 - Added automatic system theme following for the Jetpack Compose UI.
 - Added dark-mode colors for the background, cards, text, fields, progress indicators, status pills, and system bars.
