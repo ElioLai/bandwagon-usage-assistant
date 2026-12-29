@@ -1,67 +1,38 @@
-免费使用与禁止收费分发许可协议 1.0
-Free Use and No Paid Distribution License 1.0
+MIT License with Commons Clause License Condition v1.0
+
+The MIT License below is subject to the Commons Clause condition that follows.
+Third-party materials remain subject to their respective licenses.
+
+MIT License
 
 Copyright (c) 2026 The Bandwagon Usage Assistant contributors
-https://github.com/ElioLai/bandwagon-usage-assistant
 
-1. 适用范围与授权
-本许可适用于本版本中权利人有权按本条款授权的原创代码、程序、文档、图示和其他配套材料（合称“本作品”）。在遵守以下条件的前提下，任何个人、企业或其他组织均可在全球范围内免费使用、复制、修改和免费分发本作品。允许企业在内部业务中使用和部署，包括在内部网络向员工提供使用。
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-2. 禁止对本作品收费
-未经相应权利人事先书面许可，不得直接或间接向他人收取金钱或其他对价以提供本作品、其修改版或其实质性部分，或提供对其功能的访问。禁止的方式包括出售、转售、收费下载、付费解锁、会员或订阅访问、收费托管，以及将上述内容或功能作为付费产品或服务的一部分提供。更名、换标、重新打包、捆绑销售或不单独标价均不免除此限制。
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-3. 允许正常业务收费
-可以使用本作品完成有偿工作，并就自己的专业服务或工作成果（例如检测、分析或报告）收费，前提是未向客户有偿提供本作品、其实质性部分或其功能的使用权。仅因使用本作品生成成果，该成果不会自动受本许可约束。
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
-4. 免费分发
-分发本作品、修改版或其实质性部分时，须保留版权声明、原项目链接、本许可全文及适用的第三方声明。修改版须清楚标明已修改。不得就本许可涵盖的部分另行授予收费权利。
+“Commons Clause” License Condition v1.0
 
-5. 其他权利
-第三方材料及另有许可的内容仍受各自条款约束。本许可不撤销或限制任何人已依据旧版许可（包括 MIT）取得的权利。法律另行允许的使用不受影响。
+The Software is provided to you by the Licensor under the License, as defined below, subject to the following condition.
 
-6. 免责声明
-在适用法律允许的最大范围内，本作品按现状提供，不作任何明示或默示担保，包括适销性、特定用途适用性及不侵权担保。作者及权利人不承担因使用或无法使用本作品而产生的索赔、损失或责任。
+Without limiting other conditions in the License, the grant of rights under the License will not include, and the License does not grant to you, the right to Sell the Software.
 
-以下为英文译文。如有歧义，以中文为准。
-English translation. The Chinese text prevails in case of conflict.
+For purposes of the foregoing, “Sell” means practicing any or all of the rights granted to you under the License to provide to third parties, for a fee or other consideration (including without limitation fees for hosting or consulting/ support services related to the Software), a product or service whose value derives, entirely or substantially, from the functionality of the Software. Any license notice or attribution required by the License must also include this Commons Clause License Condition notice.
 
-1. Scope and permission
-This license covers the original code, programs, documentation, illustrations
-and related materials in this version that the rights holders may license on
-these terms (the Work). Subject to these terms, individuals, companies and
-other organizations worldwide may use, copy, modify and redistribute the Work
-free of charge. Internal business use and deployment, including access by
-employees over an internal network, are allowed.
-
-2. No charging for the Work
-Without prior written permission from the relevant rights holders, you may
-not directly or indirectly require payment or other consideration for the
-Work, modified versions, substantial portions, or access to their features.
-This includes sales, resale, paid downloads, paid unlocks, memberships,
-subscriptions, paid hosting and inclusion in paid products or services.
-Renaming, rebranding, repackaging, bundling or omitting a separate price
-does not remove this restriction.
-
-3. Paid professional work
-You may use the Work to perform paid work and charge for your own services or
-deliverables, such as testing, analysis or reports, provided you do not supply
-the Work, substantial portions of it or access to its features to customers
-for payment. Outputs are not covered solely because you used the Work.
-
-4. Free redistribution
-When distributing the Work, modified versions or substantial portions, retain
-copyright notices, the original project URL, this entire license and all
-applicable third-party notices. Clearly identify modified versions. You may
-not grant others the right to charge for the covered material.
-
-5. Other rights
-Third-party and separately licensed materials retain their own terms. This
-license does not revoke or restrict rights already granted under earlier
-licenses, including MIT. Rights provided by law remain unaffected.
-
-6. Disclaimer
-To the fullest extent permitted by law, the Work is provided as is, without
-express or implied warranties, including merchantability, fitness for a
-particular purpose and non-infringement. The authors and rights holders are
-not liable for claims, damages or other liability arising from use of or
-inability to use the Work.
+Software: Bandwagon Usage Assistant (https://github.com/ElioLai/bandwagon-usage-assistant)
+License: MIT License
+Licensor: The Bandwagon Usage Assistant contributors
